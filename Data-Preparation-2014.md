@@ -1,6 +1,6 @@
 ### Data Preparation of 2014 WIDA/ACCESS Data
 
-In the source code below, the data supplied by the Hawaii Department of Education is a comma separated (.csv) file named ACCESS_Data_LONG_2014_06_02_2014.csv and is located in the relative folder Data/Base_Files. Following the text data being read into R, the data is cleaned up variable by variable to ensure that it matches previously established data naming conventions. 
+In the source code below, the data supplied by the Colorado Department of Education is a comma separated (.csv) file named ACCESS_Data_LONG_2014_06_02_2014.csv and is located in the relative folder Data/Base_Files. Following the text data being read into R, the data is cleaned up variable by variable to ensure that it matches previously established data naming conventions. 
 
 ```R
 ###########################################################################

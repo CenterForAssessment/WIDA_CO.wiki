@@ -48,15 +48,15 @@ save(WIDA_CO_SGP, file="Data/WIDA_CO_SGP.Rdata")
 
 Running this analysis will internally run the five steps mentioned earlier by performing the following:
 
-1. [```prepareSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/prepareSGP.R) Combines the 2014 LONG data file with the existing longitudinal LONG file in *Hawaii_SGP@Data* and run checks associated with `prepareSGP` on merge result.
+1. [```prepareSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/prepareSGP.R) Combines the 2014 LONG data file with the existing longitudinal LONG file in *WIDA_CO_SGP@Data* and run checks associated with `prepareSGP` on merge result.
 2. [```analyzeSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/analyzeSGP.R) Performs 2014 SGP analyses including student growth percentiles, baseline student growth percentiles, student growth projections, baseline student growth projections, lagged 
 student growth projections, lagged baseline student growth projections. 
-3. [```combineSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/combineSGP.R) Merges results from 2014 analyses back into the master longitudinal record, *Hawaii_SGP@Data*, and calculates/creates scale scores associated with SGP targets.
-4. [```summarizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/summarizeSGP.R) Saves previous summaries to hard disk, *Hawaii_SGP@Summary*, as *Hawaii_SGP_Summary_2012.Rdata* and calculates new summaries for the current year.
+3. [```combineSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/combineSGP.R) Merges results from 2014 analyses back into the master longitudinal record, *WIDA_CO_SGP@Data*, and calculates/creates scale scores associated with SGP targets.
+4. [```summarizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/summarizeSGP.R) Saves previous summaries to hard disk, *WIDA_CO_SGP@Summary*, as *WIDA_CO_SGP_Summary_2012.Rdata* and calculates new summaries for the current year.
 5. [```outputSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/outputSGP.R) Exports data in multiple formats: 
-  * *WIDA_CO_SGP_Data_LONG.txt.zip* a pipe delimited copy of *Hawaii_SGP@Data*, the complete master longitudinal record.
-  * *WIDA_CO_SGP_Data_LONG_2014.txt.zip* a pipe delimited copy of the 2014 longitudinal record subsetted from *Hawaii_SGP@Data*.
-  * *WIDA_CO_SGPData_WIDE.txt.zip* a pipe delimited WIDE version of the master longitudinal record, *Hawaii_SGP@Data*.
+  * *WIDA_CO_SGP_Data_LONG.txt.zip* a pipe delimited copy of *WIDA_CO_SGP@Data*, the complete master longitudinal record.
+  * *WIDA_CO_SGP_Data_LONG_2014.txt.zip* a pipe delimited copy of the 2014 longitudinal record subsetted from *WIDA_CO_SGP@Data*.
+  * *WIDA_CO_SGPData_WIDE.txt.zip* a pipe delimited WIDE version of the master longitudinal record, *WIDA_CO_SGP@Data*.
 
 
 ### Produce the Individual Student Reports (ISRs)

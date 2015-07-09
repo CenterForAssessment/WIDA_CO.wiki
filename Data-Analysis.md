@@ -14,5 +14,5 @@ The fifth, "visualization", step of SGP analyses is run externally from the `abc
 
 For annual state testing systems like WIDA/ACCESS, SGP analyses are conducted each year using a similar script. Links to the annual data analysis scripts and accompanying documentation are provided as follows:
 
-* [2014 SGP Analysis](https://github.com/CenterForAssessment/Hawaii/wiki/Data-Analysis-2014)
-* [2015 SGP Analysis](https://github.com/CenterForAssessment/Hawaii/wiki/Data-Analysis-2015)
+* [2014 SGP Analysis](https://github.com/CenterForAssessment/WIDA_CO/wiki/Data-Analysis-2014)
+* [2015 SGP Analysis](https://github.com/CenterForAssessment/WIDA_CO/wiki/Data-Analysis-2015)
